@@ -12,8 +12,11 @@ var contactRouter = require('./app_server/routes/contact');
 var mealRouter = require('./app_server/routes/meals');
 var roomRouter = require('./app_server/routes/rooms');
 var newsRouter = require('./app_server/routes/news');
+var apiRouter = require('./app_api/routes/index');
+
 var handlebars = require('hbs');
 
+require('./app_api/models/db');
 
 var app = express();
 
@@ -38,6 +41,7 @@ app.use('/contact', contactRouter);
 app.use('/meals', mealRouter);
 app.use('/rooms', roomRouter);
 app.use('/news', newsRouter);
+app.use('/api', apiRouter);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
