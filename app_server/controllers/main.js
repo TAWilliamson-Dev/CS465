@@ -1,7 +1,7 @@
 const index = (req, res) => {
-    res.render('idnex', { title: "Travlr Getaways"});
+    res.render('index', { title: "Travlr Getaways"});
 };
 
 module.exports = {
     index
-}
+};
